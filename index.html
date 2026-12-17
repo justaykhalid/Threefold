@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <title>Threefold</title>
+</head>
+
+<body>
+    <div class="intro_nav">
+        <h1>THREEFOLD</h1>
+        <button>PLAY</button>
+        <button>SETTINGS</button>
+        <button>ABOUT</button>
+    </div>
+    <div class="inti_box">
+        <span class="inti_box_txt">
+            The game consists of 10 rounds. In each round, you choose one of three options: Rock, Paper, or Scissors.
+            Your opponent also makes a choice, and the winner of each round earns 1 point. If both players choose the
+            same option, the round ends in a draw, and no points are awarded.
+            After all 10 rounds, the player with the highest score wins. If both players have the same score, the game
+            ends in a tie.
+        </span>
+        <button>OK</button>
+    </div>
+    <div class="game">
+        <div class="scoreBoard">
+            <div class="pcScore">
+                <span class="aitxt">AI</span>
+                <div class="pcScoreBoard">
+                    <span></span>
+                </div>
+            </div>
+            <span class="centreTxt">VS</span>
+            <div class="humanscore">
+                <span>YOU</span>
+                <div class="PlayerScoreBoard">
+                    <span>
+
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="player_control">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="result">
+            <span class="resultTxt"></span>
+        </div>
+
+        <button class="nextRound">
+            Next Round
+        </button>
+
+        <button class="start">START</button>
+    </div>
+
+    <div class="endMsg">
+        <span></span>
+        <button class="playAgain">PLAY AGAIN</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
