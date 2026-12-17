@@ -1,7 +1,8 @@
 # Threefold
  
 A 10-round Rock, Paper, Scissors game against the computer, built with HTML, CSS and vanilla JavaScript.
- 
+
+ ([ Live link](https://justaykhalid.github.io/Threefold/))
 ## How to play
  
 1. Click **PLAY**, read the instructions and click **OK**.
